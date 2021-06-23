@@ -2,7 +2,7 @@
 ## initial
 1. get wallet config
 ```
-const = {
+const wallet = {
     mode: "development",
     version: "v 0.1.0 (1)",
     fiat: "USD",
