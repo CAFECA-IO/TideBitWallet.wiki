@@ -17,7 +17,7 @@ viewController.initialize(wallet);
 viewController.route("landing");
 ```
 ## ready (userBalanceInFiat, assets)
-   *  
+   *  Update User
 ```
 const _assets = assets.map((asset) => new Asset(asset));
 const user = {
