@@ -40,7 +40,7 @@ viewController.updateAssets(
 ```
    *  OnUpdateAccount
 ```
-const asset = createTestAsset()
+const asset = createTestAsset() ||  createTestAsset(user.assets[1].id) 
 const userBalanceInFiat = user.userBalanceInFiat
 
 viewController.updateAsset(
