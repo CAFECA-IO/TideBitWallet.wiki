@@ -1,6 +1,99 @@
 # Control function
-## render
+## initial
+1. get wallet config
+```
+const = {
+    mode: "development",
+    version: "v 0.1.0 (1)",
+    fiat: "USD",
+}
+```
+2. initialize viewController
+```
+viewController.initialize(wallet);
+```
+3. loading Landing Page
+```
+viewController.route("landing");
+```
+
 ## route
+#### Landing Page
+```
+viewController.route("landing");
+```
+#### Assets Page
+```
+viewController.route("assets");
+```
+#### Setting Page
+```
+viewController.route("setting");
+```
+#### Asset Page
+```
+viewController.route("asset", asset);
+```
+#### Bill Page
+```
+viewController.route("bill", bill);
+```
+#### Address Page
+```
+viewController.route("address");
+```
+
+## update
+   *  OnUpdateCurrency
+```
+const user = getUserDetail();
+user.assets = user.assets.map((asset) => new Asset(asset));
+
+viewController.updateAssets(
+      user.assets,
+      user.userBalanceInFiat,
+      wallet.fiat
+    );
+```
+   *  OnUpdateAccount
+```
+const asset = createTestAsset()
+const userBalanceInFiat = user.userBalanceInFiat
+
+viewController.updateAsset(
+      asset, userBalanceInFiat
+    );
+```
+   *  OnUpdateTransactions
+```
+const bills = getAssetDetail(user.assets[3].id)?.map((obj) => new Bill(obj));
+const asset = user.assets[3]
+viewController.updateBills(
+      asset, bills
+    );
+```
+   *  OnUpdateTransaction
+```
+const bill = bills[0];
+const asset = user.assets[3]
+
+viewController.updateBill(
+      asset, bill
+    );
+```
+ex.
+const updateBill = (bill = user.assets[3].bills[0]) => {
+        bill.confirmations += 1;
+        viewController.updateBill(user.assets[3], bills[0]);
+        if (bill.confirmations > 6) {
+          clearInterval(interval);
+        }
+      };
+const interval = setInterval(updateBill, 2000);
+```
+
+```
+
 
 # Model
 ## Asset
@@ -20,4 +113,20 @@ Search Key: assetId
       confirmations: 0,
     }
 ]
+```
+## Bill
+Search Key: bill.id
+```json
+{
+      id: randomHex(32),
+      txid: "0xa51396e2d31bef6825b25d7078a912e3d9ecaab6bdce949e2ed5193bb7c73044",
+      amount: 0.1,
+      fee: 0.000021,
+      message: "",
+      timestamp: 1625993323880,
+      direction: "receive",
+      from: "0xd885833741f554a0e64ffd1141887d65e0dded01",
+      to: "0xe0642b1b64b8b0214e758dd0be63242839e63db7",
+      confirmations: 1,
+    },
 ```
