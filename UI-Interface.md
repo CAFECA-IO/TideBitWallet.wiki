@@ -1,9 +1,7 @@
 [未完成]
 1. popup: loading, success, error, confirm 0.5d
-2. AddressScreen 2h
-3. progress transition 0.1h
-4. TransactionScreen 1d
-5. MnemonicScreen 1d
+2. TransactionScreen 1d
+3. MnemonicScreen 1d
 
 # Control function
 ## initial
