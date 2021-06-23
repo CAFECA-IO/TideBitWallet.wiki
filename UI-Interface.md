@@ -43,12 +43,20 @@ viewController.route("bill", bill);
 viewController.route("address");
 ```
 
+## ready (userBalanceInFiat, assets)
+   *  
+```
+const _assets = assets.map((asset) => new Asset(asset));
+const user = {
+  userBalanceInFiat,
+  _assets
+}
+viewController.updateUser(user);
+viewController.route("assets");
+```
 ## update
    *  OnUpdateCurrency
 ```
-const user = getUserDetail();
-user.assets = user.assets.map((asset) => new Asset(asset));
-
 viewController.updateAssets(
       user.assets,
       user.userBalanceInFiat,
