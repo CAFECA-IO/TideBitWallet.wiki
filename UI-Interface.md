@@ -16,33 +16,6 @@ viewController.initialize(wallet);
 ```
 viewController.route("landing");
 ```
-
-## route
-#### Landing Page
-```
-viewController.route("landing");
-```
-#### Assets Page
-```
-viewController.route("assets");
-```
-#### Setting Page
-```
-viewController.route("setting");
-```
-#### Asset Page
-```
-viewController.route("asset", asset);
-```
-#### Bill Page
-```
-viewController.route("bill", bill);
-```
-#### Address Page
-```
-viewController.route("address");
-```
-
 ## ready (userBalanceInFiat, assets)
    *  
 ```
@@ -100,7 +73,31 @@ const updateBill = (bill = user.assets[3].bills[0]) => {
       };
 const interval = setInterval(updateBill, 2000);
 ```
-
+## route
+#### Landing Page
+```
+viewController.route("landing");
+```
+#### Assets Page
+```
+viewController.route("assets");
+```
+#### Setting Page
+```
+viewController.route("setting");
+```
+#### Asset Page
+```
+viewController.route("asset", asset);
+```
+#### Bill Page
+```
+viewController.route("bill", bill);
+```
+#### Address Page
+```
+viewController.route("address");
+```
 
 # Model
 ## Asset
