@@ -18,6 +18,8 @@ viewController.route("landing");
 ```
 ## ready (userBalanceInFiat, assets)
    *  Update User
+        * @params { String } userBalanceInFiat
+        * @params { List of AssetModel } assets
 ```
 const _assets = assets.map((asset) => new Asset(asset));
 const user = {
