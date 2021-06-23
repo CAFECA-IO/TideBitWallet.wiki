@@ -82,6 +82,7 @@ viewController.updateBill(
     );
 ```
 ex.
+```
 const updateBill = (bill = user.assets[3].bills[0]) => {
         bill.confirmations += 1;
         viewController.updateBill(user.assets[3], bills[0]);
@@ -90,8 +91,6 @@ const updateBill = (bill = user.assets[3].bills[0]) => {
         }
       };
 const interval = setInterval(updateBill, 2000);
-```
-
 ```
 
 
