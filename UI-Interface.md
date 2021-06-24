@@ -55,8 +55,8 @@ viewController.updateAsset(
     );
 ```
    *  OnUpdateTransactions
-* @params { List of Bill } bills
-* @params { Asset } asset
+* @params { List of Bill } bills [參考Model of Bill]
+* @params { Asset } asset [參考Model of Asset]
 ```
 const bills = getAssetDetail(user.assets[3].id)?.map((obj) => new Bill(obj));
 const asset = user.assets[3]
@@ -115,6 +115,38 @@ viewController.route("address");
 ```
 
 # Model
+## Wallet
+* @params { String } mode
+* @params { String } version
+* @params { String } fiat
+```json
+{
+    "mode": "development",
+    "version": "v 0.1.0 (1)",
+    "fiat": "USD",
+}
+```
+## User
+* @params { String } userBalanceInFiat
+* @params { List of Asset }  Asset
+```json
+{
+    "userBalanceInFiat": "52.29",
+    "assets": [
+                {
+                  "id": "e0642b1b64b8b0214e758dd0be63242839e63db7",
+                  "name": "Ethereum",
+                  "symbol": "ETH",
+                  "network": "ropsten",
+                  "decimals": 18,
+                  "publish": false,
+                  "image": "https://www.tidebit.one/icons/eth.png",
+                  "balance": 2,
+                  "inFiat": 2048
+                  },
+              ],
+}
+```
 ## Asset
 Search Key: asset.id
 * @params { HexString } id
@@ -165,13 +197,3 @@ Search Key: bill.id
       "confirmations": 1,
 },
 ```
-## Wallet
-* @params { String } mode
-* @params { String } version
-* @params { String } fiat
-```json
-{
-    "mode": "development",
-    "version": "v 0.1.0 (1)",
-    "fiat": "USD",
-}
