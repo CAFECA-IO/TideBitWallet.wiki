@@ -107,20 +107,51 @@ viewController.route("address");
 ```
 
 # Model
+## Account
+Search Key: account.id
+```json
+{
+    "accountID": ""
+    "totalValue": {
+      "amount": 1024,
+      "unit": "USD"
+    },
+    "assets": [
+      {
+        "id": e0642b1b64b8b0214e758dd0be63242839e63db7,
+        "name": "Bitcoin",
+        "symbol": "BTC",
+        "network": "mainnet",
+        "decimals": 8,
+        "publish": true,
+        "image": "https://www.tidebit.one/icons/btc.png",
+        "balance": 0,
+        "value": {
+          "amount": 2048,
+          "unit": "USD"
+        }
+      }
+    ]
+}
+```
+
 ## Asset
-Search Key: assetId
+Search Key: asset.id
 ```json
 [
      {
-        id: "e0642b1b64b8b0214e758dd0be63242839e63db7",
-        name: "Ethereum",
-        symbol: "ETH",
-        network: "ropsten",
-        decimals: 18,
-        publish: false,
-        image: "https://www.tidebit.one/icons/eth.png",
-        balance: 2,
-        inFiat: 52.29,
+        "id": "e0642b1b64b8b0214e758dd0be63242839e63db7",
+        "name": "Ethereum",
+        "symbol": "ETH",
+        "network": "ropsten",
+        "decimals": 18,
+        "publish": false,
+        "image": "https://www.tidebit.one/icons/eth.png",
+        "balance": 2,
+        "value": {
+          "amount": 2048,
+          "unit": "USD"
+        }
       }
 ]
 ```
