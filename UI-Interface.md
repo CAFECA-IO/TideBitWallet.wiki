@@ -38,7 +38,7 @@ viewController.route("assets");
    *  OnUpdateCurrency
 * @params { List of AssetModel } assets
 * @params { String } userBalanceInFiat ex: 50.0
-* @params { String } fiat
+* @params { String } fiat [Optional]
 ```
 viewController.updateAssets(
       user.assets,
