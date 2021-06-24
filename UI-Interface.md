@@ -5,7 +5,7 @@
 
 # Control function
 ## initial
-1. get wallet config
+1. getWalletConfig()
 ```
 const wallet = {
     mode: "development",
@@ -36,6 +36,9 @@ viewController.route("assets");
 ```
 ## update
    *  OnUpdateCurrency
+* @params { List of AssetModel } assets
+* @params { String } userBalanceInFiat ex: 50.0
+* @params { String } fiat
 ```
 viewController.updateAssets(
       user.assets,
