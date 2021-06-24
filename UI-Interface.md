@@ -1,7 +1,38 @@
 [未完成]
-1. popup: loading, success, error, confirm 0.5d
-2. TransactionScreen 1d
-3. MnemonicScreen 1d
+1. MnemonicScreen 1d
+
+### 基本資料
+* 拿app版本、錢包對應的法幣、模式(develop/production)
+```
+getWalletConfig()
+```
+* user對應法幣的總資產及user名下的資產清單
+```
+getUserDetail()
+```
+* 拿資產下的交易清單
+```
+getAssetDetails(asset.id)
+```
+* 拿資產的地址
+```
+getAddress(asset.id)
+```
+## 交易相關
+### 發送交易
+* @params {String} to
+* @params {String} amount
+* @params {String} priority
+* @params {String} gasPrice
+* @params {String} gas
+```
+sendTransaction(to, amount, {priority, gasPrice, gas} = {})
+```
+### 拿fee per unit (size for BTC, gas for ETH)
+算好的
+```
+fee = getTransactionFee({to, amount, message})
+```
 
 # Control function
 ## initial
