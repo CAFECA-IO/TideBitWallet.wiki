@@ -172,6 +172,6 @@ Search Key: bill.id
 ```json
 {
     "mode": "development",
-    "version: "v 0.1.0 (1)",
+    "version": "v 0.1.0 (1)",
     "fiat": "USD",
 }
