@@ -40,7 +40,7 @@ viewController.route("assets");
 viewController.updateAssets(
       user.assets,
       user.userBalanceInFiat,
-      wallet.fiat
+      wallet.fiat 
     );
 ```
    *  OnUpdateAccount
@@ -195,3 +195,11 @@ Search Key: bill.id
       confirmations: 1,
     },
 ```
+
+## Wallet
+```
+{
+    mode: "development",
+    version: "v 0.1.0 (1)",
+    fiat: "USD",
+}
