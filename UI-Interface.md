@@ -64,6 +64,7 @@ const user = {
 viewController.updateUser(user);
 viewController.route("assets");
 ```
+# TideWalletJS 可以用來控制畫面更新的介面
 ## update
 *  OnUpdateCurrency
 * @params { List of Asset } assets [參考Model of Asset]
