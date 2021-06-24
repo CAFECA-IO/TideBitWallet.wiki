@@ -153,7 +153,7 @@ Search Key: bill.id
 * @params { Integer } confirmations
 ```json
 {
-      "id": randomHex(32),
+      "id": "e0642b1b64b8b0214e758dd0be632d9ecaab6bdc",
       "txid": "0xa51396e2d31bef6825b25d7078a912e3d9ecaab6bdce949e2ed5193bb7c73044",
       "amount": 0.1,
       "fee": 0.000021,
@@ -166,12 +166,12 @@ Search Key: bill.id
 },
 ```
 ## Wallet
-```
 * @params { String } mode
 * @params { String } version
 * @params { String } fiat
+```json
 {
-    mode: "development",
-    version: "v 0.1.0 (1)",
-    fiat: "USD",
+    "mode": "development",
+    "version: "v 0.1.0 (1)",
+    "fiat": "USD",
 }
