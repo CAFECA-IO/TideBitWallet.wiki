@@ -18,7 +18,7 @@ viewController.initialize(wallet);
 ```
 viewController.route("landing");
 ```
-## ready (userBalanceInFiat, assets)
+## ready 
 *  Update User
 * @params { String } userBalanceInFiat ex: 50.0
 * @params { List of Asset} assets [參考Model of Asset]
@@ -153,17 +153,17 @@ Search Key: bill.id
 * @params { Integer } confirmations
 ```json
 {
-      id: randomHex(32),
-      txid: "0xa51396e2d31bef6825b25d7078a912e3d9ecaab6bdce949e2ed5193bb7c73044",
-      amount: 0.1,
-      fee: 0.000021,
-      message: "",
-      timestamp: 1625993323880,
-      direction: "receive",
-      from: "0xd885833741f554a0e64ffd1141887d65e0dded01",
-      to: "0xe0642b1b64b8b0214e758dd0be63242839e63db7",
-      confirmations: 1,
-    },
+      "id": randomHex(32),
+      "txid": "0xa51396e2d31bef6825b25d7078a912e3d9ecaab6bdce949e2ed5193bb7c73044",
+      "amount": 0.1,
+      "fee": 0.000021,
+      "message": "",
+      "timestamp": 1625993323880,
+      "direction": "receive",
+      "from": "0xd885833741f554a0e64ffd1141887d65e0dded01",
+      "to": "0xe0642b1b64b8b0214e758dd0be63242839e63db7",
+      "confirmations": 1,
+},
 ```
 ## Wallet
 ```
