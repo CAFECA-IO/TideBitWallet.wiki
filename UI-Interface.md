@@ -1,10 +1,12 @@
 [未完成]
 1. MnemonicScreen 1d
 
-### 基本資料
+## UI 需要TideWalletJS 提供的function
+### 錢包資訊
 * 拿app版本、錢包對應的法幣、模式(develop/production)
 ```
 getWalletConfig()
+### User資訊
 ```
 * user對應法幣的總資產及user名下的資產清單
 ```
@@ -18,8 +20,8 @@ getAssetDetails(asset.id)
 ```
 getAddress(asset.id)
 ```
-## 交易相關
-### 發送交易
+### 交易相關
+#### 發送交易
 * @params {String} to
 * @params {String} amount
 * @params {String} priority
