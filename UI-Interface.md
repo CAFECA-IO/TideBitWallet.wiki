@@ -10,7 +10,7 @@ getWalletConfig()
 ### User資訊
 * user對應法幣的總資產及user名下的資產清單
 ```
-getUserDetail()
+getUserDetail(id)
 ```
 * 拿資產下的交易清單
 ```
