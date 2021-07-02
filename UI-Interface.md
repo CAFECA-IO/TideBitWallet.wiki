@@ -38,14 +38,17 @@ fee = getTransactionFee({to, amount, message})
 
 # Control function
 ## initial
-1. get wallet config
-* @params { Wallet } wallet [參考Model of Wallet]
+1. get Version
+* @params { String } version 
 ```
-const wallet = getWalletConfig()
+const wallet = getVersion()
 ```
-2. initialize viewController
+2. update viewController
+* @params { TideWallet } wallet
+* @params { String } version
+* @params { String } mode [Optional]
 ```
-viewController.initialize(wallet);
+viewController.updateConfig(wallet, version, mode);
 ```
 3. loading Landing Page
 ```
