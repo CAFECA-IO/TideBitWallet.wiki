@@ -152,15 +152,16 @@ viewController.route("address");
 ```
 
 # Model
-## Wallet
-* @params { String } mode
-* @params { String } version
-* @params { String } fiat
+
+## Fiat
+* @params { String } name
+* @params { String } currencyId
+* @params { String } exchangeRate
 ```json
 {
-    "mode": "development",
-    "version": "v 0.1.0 (1)",
-    "fiat": "USD",
+    "name": "USD",
+    "currencyId": "5b1ea92e584bf50020130613)",
+    "exchangeRate": "324.23",
 }
 ```
 ## User
@@ -186,7 +187,8 @@ viewController.route("address");
 ```
 ## Asset
 Search Key: asset.id
-* @params { HexString } id
+* @params { String } accountcurrencyId
+* @params { String } accountType
 * @params { String } name
 * @params { String } symbol
 * @params { String } network
@@ -197,15 +199,16 @@ Search Key: asset.id
 * @params { String } inFiat
 ```json
 {
-  "id": "e0642b1b64b8b0214e758dd0be63242839e63db7",
+  "accountcurrencyId": ""eb765b46-ee12-4a6c-86b0-17bb84ab886e"",
+  "accountType": "ETH", // "ETH" || "BTC"
   "name": "Ethereum",
   "symbol": "ETH",
   "network": "ropsten",
   "decimals": 18,
   "publish": false,
   "image": "https://www.tidebit.one/icons/eth.png",
-  "balance": 2,
-  "inFiat": 2048
+  "balance": "2",
+  "inFiat": "1024"
   },
 ```
 ## Bill
@@ -217,8 +220,9 @@ Search Key: bill.id
 * @params { String } message
 * @params { Integer } timestamp
 * @params { String } direction
-* @params { String } from
-* @params { String } to
+* @params { String } sourceAddresses
+* @params { String } destinationAddresses
+* @params { String } status
 * @params { Integer } confirmations
 ```json
 {
@@ -229,8 +233,9 @@ Search Key: bill.id
       "message": "",
       "timestamp": 1625993323880,
       "direction": "receive",
-      "from": "0xd885833741f554a0e64ffd1141887d65e0dded01",
-      "to": "0xe0642b1b64b8b0214e758dd0be63242839e63db7",
+      "sourceAddresses": "0xd885833741f554a0e64ffd1141887d65e0dded01",
+      "destinationAddresses": "0xe0642b1b64b8b0214e758dd0be63242839e63db7",
       "confirmations": 1,
+      "statue": "pending", // """"""
 },
 ```
