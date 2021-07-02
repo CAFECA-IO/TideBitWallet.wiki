@@ -165,30 +165,31 @@ viewController.route("address");
 }
 ```
 ## User
-* @params { String } userBalanceInFiat
+* @params { String } balance
 * @params { List of Asset }  Asset
 ```json
 {
-    "userBalanceInFiat": "52.29",
+    "balance": "52.29",
     "assets": [
                 {
-                  "id": "e0642b1b64b8b0214e758dd0be63242839e63db7",
-                  "name": "Ethereum",
-                  "symbol": "ETH",
-                  "network": "ropsten",
-                  "decimals": 18,
-                  "publish": false,
-                  "image": "https://www.tidebit.one/icons/eth.png",
-                  "balance": 2,
-                  "inFiat": 2048
-                  },
+                   "accountcurrencyId": "eb765b46-ee12-4a6c-86b0-17bb84ab886e",
+                   "accountType": "ETH",
+                   "name": "Ethereum",
+                   "symbol": "ETH",
+                   "network": "ropsten",
+                   "decimals": 18,
+                   "publish": false,
+                   "image": "https://www.tidebit.one/icons/eth.png",
+                   "balance": "2",
+                   "inFiat": "1024"
+                 },
               ],
 }
 ```
 ## Asset
 Search Key: asset.id
 * @params { String } accountcurrencyId
-* @params { String } accountType
+* @params { String } accountType // "ETH" || "BTC"
 * @params { String } name
 * @params { String } symbol
 * @params { String } network
@@ -199,8 +200,8 @@ Search Key: asset.id
 * @params { String } inFiat
 ```json
 {
-  "accountcurrencyId": ""eb765b46-ee12-4a6c-86b0-17bb84ab886e"",
-  "accountType": "ETH", // "ETH" || "BTC"
+  "accountcurrencyId": "eb765b46-ee12-4a6c-86b0-17bb84ab886e",
+  "accountType": "ETH",
   "name": "Ethereum",
   "symbol": "ETH",
   "network": "ropsten",
@@ -236,6 +237,6 @@ Search Key: bill.id
       "sourceAddresses": "0xd885833741f554a0e64ffd1141887d65e0dded01",
       "destinationAddresses": "0xe0642b1b64b8b0214e758dd0be63242839e63db7",
       "confirmations": 1,
-      "statue": "pending", // """"""
+      "statue": "pending", 
 },
 ```
